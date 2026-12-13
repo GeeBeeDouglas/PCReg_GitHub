@@ -111,7 +111,7 @@ public class CourseController {
 	  }
 
 	 }
-	 @PostMapping("/login")
+	/* @PostMapping("/login")
 	    public ResponseEntity<?> login(@RequestBody Map<String, String> loginRequest) {
 	        String studentId = loginRequest.get("studentId");
 	        String password = loginRequest.get("password");
@@ -129,7 +129,7 @@ public class CourseController {
 	            error.put("message", "Invalid Student ID or Password");
 	            return ResponseEntity.status(HttpStatus.UNAUTHORIZED).body(error);
 	        }
-	    }
+	    }*/
 
 
 	}
