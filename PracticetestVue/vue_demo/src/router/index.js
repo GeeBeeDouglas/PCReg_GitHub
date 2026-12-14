@@ -1,4 +1,30 @@
-import { createRouter, createWebHistory } from 'vue-router'
+
+import { createRouter, createWebHistory } from 'vue-router';
+import StudentLogin from '../components/StudentLogin.vue';
+import HelloWorld from '../components/HelloWorld.vue';
+const routes = [
+  {
+    path: '/',
+    name: 'Login',
+    component: StudentLogin
+  },
+  {
+    path: '/helloworld',
+    name: 'HelloWorld',
+    component: HelloWorld
+  }
+];
+const router = createRouter({
+  history: createWebHistory(),
+  routes
+});
+export default router;
+
+
+
+
+
+/*import { createRouter, createWebHistory } from 'vue-router'
 import StudentLogin from "../components/StudentLogin.vue";
 //import RegisteredCourseList from "../components/RegisteredCourseList.vue";
 //import CourseList from "../components/CourseList";
@@ -17,5 +43,5 @@ const router = createRouter({
   routes,
 });
 
-export default router;
+export default router;*/
 
